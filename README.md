@@ -364,13 +364,6 @@ Computer Science & Engineering Undergraduate
 - Tailwind CSS
 - REST APIs
 
----
-
-# 📄 License
-
-This project is licensed under the **MIT License**.
-
----
 
 ## ⭐ Support
 
